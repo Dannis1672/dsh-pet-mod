@@ -17,6 +17,8 @@ BUNDLE = {
     "README.md",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
+    "guide/twins-guide.png",
+    "guide/ai-prompts.txt",
     *(
         f"resources/{role}/{name}"
         for role in ("栗团", "月芽")

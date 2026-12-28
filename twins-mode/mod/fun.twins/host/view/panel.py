@@ -265,6 +265,7 @@ class Panel(QDialog):
         super().__init__()
         self.session = session
         self.chooser = None
+        self.guide = None
         self.setWindowTitle("双生")
         self.setObjectName("twinsPanel")
         self.setWindowFlag(Qt.WindowType.WindowContextHelpButtonHint, False)
@@ -275,6 +276,9 @@ class Panel(QDialog):
         grid.setSpacing(13)
         top = QHBoxLayout()
         top.addWidget(label("双生", "heading"))
+        self.help_button = button("使用指南", self.show_guide, "textOnly", 32)
+        self.help_button.setToolTip("查看安装流程、复制公开版直链和 AI 提示词")
+        top.addWidget(self.help_button)
         top.addStretch()
         self.roam = button("自由散步", lambda value: session.runtime.apply(roam=value), height=32)
         self.roam.setToolTip("允许两只分别散步、张望和休息")
@@ -391,6 +395,15 @@ class Panel(QDialog):
         self.message.style().unpolish(self.message)
         self.message.style().polish(self.message)
 
+    def show_guide(self):
+        if self.guide is None:
+            from .guide import Guide
+
+            self.guide = Guide(self)
+        self.guide.showNormal()
+        self.guide.raise_()
+        self.guide.activateWindow()
+
     def select(self):
         if self.chooser is not None:
             self.chooser.raise_()
@@ -411,6 +424,8 @@ class Panel(QDialog):
             self.chooser = None
 
     def hideEvent(self, event):
+        if self.guide is not None:
+            self.guide.close()
         if self.chooser is not None:
             self.chooser.reject()
         super().hideEvent(event)

@@ -59,8 +59,28 @@ def exercise(app, host, primary, report, args, folder):
     report["clips"] = [len(w.role.model.clips) for w in s.windows]
     report["panel_buttons"] = list(s.panel.buttons)
     assert len(report["panel_buttons"]) == 14
+    # The test host is offscreen. Copy tests use Qt's private clipboard, never the desktop.
+    assert app.platformName() == "offscreen"
+    s.panel.help_button.click()
+    flush()
+    guide = s.panel.guide
+    assert guide.isVisible() and not guide.chart.image.pixmap().isNull()
+    guide.copy.click()
+    url = app.clipboard().text()
+    manifest = json.loads((folder / "mods" / OWNER / "mod.json").read_text("utf-8"))
+    assert url.endswith(f"/twins-v{manifest['version']}/{OWNER}-{manifest['version']}.zip")
+    guide.tabs.setCurrentIndex(1)
+    texts = set()
+    for i in range(guide.choice.count()):
+        guide.choice.setCurrentIndex(i)
+        guide.copy.click()
+        value = app.clipboard().text()
+        assert value == guide.text.toPlainText() and "双生" in value
+        texts.add(value)
+    assert len(texts) == 3 and any(url in v for v in texts)
     s.panel.close()
-    assert not s.panel.isVisible() and s.active
+    assert not guide.isVisible() and not s.panel.isVisible() and s.active
+    report["guide_and_prompts"] = True
     runtime.open()
     s.panel.auto.click()
     assert not runtime.options.automatic

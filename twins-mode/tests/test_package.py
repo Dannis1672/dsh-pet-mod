@@ -36,6 +36,10 @@ class Packaging(unittest.TestCase):
             self.assertTrue(all(name.startswith("fun.twins/") for name in names))
             self.assertEqual(sum("/resources/" in name for name in names), 8)
             self.assertFalse(any("/pair/" in name or "local-pair" in name for name in names))
+            self.assertTrue(zf.read("fun.twins/guide/twins-guide.png").startswith(b"\x89PNG\r\n\x1a\n"))
+            prompts = zf.read("fun.twins/guide/ai-prompts.txt").decode("utf-8")
+            self.assertEqual(prompts.count("\n## "), 3)
+            self.assertIn(path.name, prompts)
 
     def test_portable_pair(self):
         path = build.build(self.work, self.pair)
