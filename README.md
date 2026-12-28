@@ -12,7 +12,7 @@
 | [`feiyu-sanguosha-noname/`](feiyu-sanguosha-noname/) | **肥鱼三国杀（无名杀独立版）**：含肥鱼工坊 Q 萌群英、抚琴益州 / 海克斯抚琴益州、百战成名、孤城长夜等完整扩展源码、工具链与文档 |
 | [`bongo-feiyu/`](bongo-feiyu/) | **肥鱼 Bongo Cat v1.9.4** · Mver Lite Windows 独立版和 PetCore 扩展，九套形象、全套连袖、快速拍键与每日统计 |
 | [双生](twins-mode/) | PetCore 5.0 离线双宠扩展，含两只原创搭档、14 组互动和本地 Spine 3.8 双模型导入。[安装流程与 AI 提示词](twins-mode/INSTALL.md) |
-| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（18 项正式资源，已移除旧测试包与有问题的角色素材包） |
+| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（22 项正式资源，含 15 个功能扩展） |
 
 ---
 
@@ -20,6 +20,8 @@
 
 前往本仓库的 [Releases](https://github.com/MerZlin/dsh-pet-mod/releases)：
 
+- **[双生 v1.0.1](https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.0.1)**
+  - [`fun.twins-1.0.1.zip`](https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip) 由 [Dannis1672](https://github.com/Dannis1672) 贡献。支持两只原创搭档、14 组离线互动和本地 Spine 3.8 双模型，适用于大肥鱼桌宠 5.0。
 - **`travel-feiyu-v2.2.0`**：
   - `fun.travel-2.2.0.zip` — `dsh-pet-core` 旅行肥鱼功能扩展包
   - `TravelFeiyu-windows-x64-v2.2.0.zip` — Windows 独立桌面版（解压运行 `TravelFeiyu.exe`，也可在桌宠「资源与 DLC」一键安装启动）

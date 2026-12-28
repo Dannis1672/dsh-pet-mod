@@ -1,6 +1,6 @@
 # 双生 1.0.1 安装与使用
 
-**[下载可导入的 ZIP](https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip)**　·　[作者发布页与校验值](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.0.1)　·　[查看大图](mod/fun.twins/guide/twins-guide.png)　·　[复制 AI 提示词](#ai-提示词)
+**[下载可导入的 ZIP](https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip)**　·　[作者发布页与校验值](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.0.1)　·　[查看大图](mod/fun.twins/guide/twins-guide.png)　·　[复制 AI 提示词](#ai-提示词)
 
 适用于大肥鱼桌宠（DSH 桌宠）5.0。公开版包含栗团和月芽，下载完成后可离线使用，无需连接助手、申请密钥或自行准备模型。
 
@@ -10,8 +10,10 @@
 
 ## 在桌宠里安装
 
+在「设置 → 资源与 DLC」刷新清单，搜索「双生」并安装。也可按下面的步骤使用直链或 ZIP。三种方式任选一种即可。
+
 1. **开启权限。** 右键原桌宠，打开「桌宠设置 → 扩展管理」。功能扩展在桌宠进程内运行。确认已安装的扩展来源可信后，勾选「允许功能扩展」并保存。设置窗口会关闭，重新进入「扩展管理」。已允许时可直接继续。
-2. **只选一种方式安装。** 若列表里已有 `fun.twins`，先确认版本和来源。链接安装会替换同标识的旧程序，请保留原始安装包。已有 1.0.1 可跳到下一步。
+2. **使用直链或 ZIP 时只选一种方式。** 若列表里已有 `fun.twins`，先确认版本和来源。链接安装会替换同标识的旧程序，请保留原始安装包。已有 1.0.1 可跳到下一步。
 
 | 手里的内容 | 在「扩展管理」中操作 |
 | --- | --- |
@@ -21,7 +23,7 @@
 **复制这整行到「zip / 目录链接」**
 
 ```text
-https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip
+https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip
 ```
 
 3. **打开双生。** 安装成功会自动重载。在「已安装的扩展」里确认「双生 · fun.twins」已启用。右键原桌宠，点「双生」。也可以在「桌宠设置 → 扩展管理 → 加装扩展 → 双生」点「打开双生面板」。
@@ -64,7 +66,7 @@ https://github.com/MerZlin/dsh-pet-indesktop/releases/tag/5.0.0
 作者发布页
 https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.0.1
 可粘贴到桌宠的 ZIP 直链
-https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip
+https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip
 
 我已经装好桌宠的话，直接从「桌宠设置 → 扩展管理」开始。先解释「允许功能扩展」会影响其他功能扩展，提醒我核实来源，勾选并保存。保存会关闭设置，请带我重新进入「扩展管理」。在「从链接安装」的「zip / 目录链接」框粘贴上面的完整 ZIP 直链，点「下载并安装」。请让我核对名称、版本和来源再确认。如果我已有同一扩展，请先说明覆盖风险，保留原包和个人设置。
 

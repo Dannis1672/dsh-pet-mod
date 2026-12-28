@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T16:35:06Z",
+  "generated_at": "2026-12-28T17:38:03Z",
   "items": [
     {
       "id": "feiyu-hd-work",
@@ -816,6 +816,43 @@
         "launch_exe": "Bongo Cat Mver.exe",
         "preserve_paths": [
           "ui.json"
+        ]
+      }
+    },
+    {
+      "id": "fun.twins",
+      "kind": "feature_mod",
+      "name": "双生（功能扩展）",
+      "version": "1.0.1",
+      "summary": "两只桌宠各自散步和休息，靠近后分享百奇、看蝴蝶或追逐。可点播 14 组互动，支持本地 Spine 3.8 双角色。",
+      "released_at": "2026-12-28T17:36:59Z",
+      "files": [
+        {
+          "filename": "fun.twins-1.0.1.zip",
+          "size": 953691,
+          "sha256": "8f3476043519de967cf500f3472188785336b15edfe13dc0fc1810d34c7dd42d",
+          "urls": [
+            "https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip"
+          ]
+        }
+      ],
+      "min_core_version": ">=0.5.0,<1.0.0",
+      "tags": [
+        "功能扩展",
+        "桌宠互动",
+        "社区贡献"
+      ],
+      "links": {
+        "github": "https://github.com/MerZlin/dsh-pet-mod/releases/tag/twins-v1.0.1"
+      },
+      "meta": {
+        "mod_id": "fun.twins",
+        "capabilities": [
+          "character.read",
+          "settings.read",
+          "settings.write",
+          "files.read",
+          "filesystem.user_data"
         ]
       }
     }

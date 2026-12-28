@@ -1,6 +1,6 @@
 # 双生
 
-**[下载双生 1.0.1](https://github.com/Dannis1672/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip)**　·　[安装流程图和 AI 提示词](INSTALL.md)　·　[作者发布页](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.0.1)
+**[下载双生 1.0.1](https://github.com/MerZlin/dsh-pet-mod/releases/download/twins-v1.0.1/fun.twins-1.0.1.zip)**　·　[安装流程图和 AI 提示词](INSTALL.md)　·　[作者发布页](https://github.com/Dannis1672/dsh-pet-mod/releases/tag/twins-v1.0.1)
 
 为 DSH 桌宠 5.0 增加两只可以独立行动的桌宠。栗团在桌角伸个懒腰，月芽散步经过，碰面时才有机会停下来聊几句，或一起追着蝴蝶看。
 
