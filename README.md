@@ -11,6 +11,7 @@
 | [`travel-feiyu/`](travel-feiyu/) | **旅行肥鱼 v2.2.0**（手绘小屋、杂货铺与双槽行囊 + 22 种透明食物素材 + 30 种奇遇明信片 + 10 位 Q 版团子 AI 娘上门做客），同时提供 **PetCore 桌宠 Mod**、**Windows 独立版 `.exe`** 与 **Web / Android `.apk`** 工程 |
 | [`feiyu-sanguosha-noname/`](feiyu-sanguosha-noname/) | **肥鱼三国杀（无名杀独立版）**：含肥鱼工坊 Q 萌群英、抚琴益州 / 海克斯抚琴益州、百战成名、孤城长夜等完整扩展源码、工具链与文档 |
 | [`bongo-feiyu/`](bongo-feiyu/) | **肥鱼 Bongo Cat v1.9.4** · Mver Lite Windows 独立版和 PetCore 扩展，九套形象、全套连袖、快速拍键与每日统计 |
+| [双生](twins-mode/) | PetCore 5.0 离线双宠扩展，含两只原创搭档、14 组互动和本地 Spine 3.8 双模型导入。[安装流程与 AI 提示词](twins-mode/INSTALL.md) |
 | `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（18 项正式资源，已移除旧测试包与有问题的角色素材包） |
 
 ---

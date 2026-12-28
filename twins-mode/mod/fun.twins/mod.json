@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "kind": "feature",
+  "id": "fun.twins",
+  "name": "双生",
+  "name_zh": "双生",
+  "summary_zh": "两只桌宠各自散步和休息，靠近后分享百奇、看蝴蝶或追逐。可点播 14 组互动，支持本地 Spine 3.8 双角色。",
+  "version": "1.0.1",
+  "author": "Dannis1672",
+  "api_version": "1",
+  "core_requires": ">=0.5.0,<1.0.0",
+  "execution": "host-only",
+  "entrypoint": "host/__init__.py:create_host",
+  "capabilities": ["character.read", "settings.read", "settings.write", "files.read", "filesystem.user_data"]
+}
