@@ -12,7 +12,7 @@
 | [`feiyu-sanguosha-noname/`](feiyu-sanguosha-noname/) | **肥鱼三国杀（无名杀独立版）**：含肥鱼工坊 Q 萌群英、抚琴益州 / 海克斯抚琴益州、百战成名、孤城长夜等完整扩展源码、工具链与文档 |
 | [`bongo-feiyu/`](bongo-feiyu/) | **肥鱼 Bongo Cat v1.9.4** · Mver Lite Windows 独立版和 PetCore 扩展，九套形象、全套连袖、快速拍键与每日统计 |
 | [双生](twins-mode/) | PetCore 5.0 离线双宠扩展，含两只原创搭档、14 组互动和本地 Spine 3.8 双模型导入。[安装流程与 AI 提示词](twins-mode/INSTALL.md) |
-| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（22 项正式资源，含 15 个功能扩展） |
+| `dlc-index.json`、`packs-index.json` | [dsh-pet-indesktop](https://github.com/MerZlin/dsh-pet-indesktop) 应用内「设置 → 资源与 DLC」读取的官方正式清单（19 项正式资源，含 15 个功能扩展） |
 
 ---
 
@@ -43,13 +43,3 @@
 ## 许可
 
 角色与二创素材版权归原画师与作者所有，仅用于学习交流与大肥鱼桌宠生态；第三方许可声明见各子项目目录内 `THIRD_PARTY_NOTICES.md` 与 `LICENSE`。
-
-## 肥鱼轻量高清素材包 1.0.0
-
-在桌宠设置的「资源与 DLC」里选择「角色素材」，下载并勾选安装后立即切换。三个主题独立安装，保留原生 640×360 透明帧和 24 fps，含待机、移动、转向、点击、拖拽。完整版 ZIP 及来源声明见[素材包发行页](https://github.com/MerZlin/dsh-pet-mod/releases/tag/feiyu-hd-v1.0.0)。
-
-| 主题 | 额外动作 | ZIP |
-|---|---|---|
-| 专注工作 | 写代码、敲桌、小憩、五子棋 | 34.5 MB |
-| 午后游乐 | 跳舞、魔方、小汽车、抛接球、跳跃 | 39.8 MB |
-| 美食时光 | 吃午餐、吃 Token、大闸蟹、冰淇淋、月饼 | 39.8 MB |
