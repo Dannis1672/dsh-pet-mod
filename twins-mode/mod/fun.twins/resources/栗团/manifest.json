@@ -1,0 +1,23 @@
+{
+  "spine": {
+    "skeleton": "pet.json",
+    "atlas": "pet.atlas",
+    "height": 236,
+    "centerX": 0,
+    "floorY": 0,
+    "designHeight": 263,
+    "stride": 116
+  },
+  "actions": {
+    "idle": "Idle",
+    "move": "Move",
+    "click": "Interact",
+    "drag": "Drag",
+    "random": "Stretch",
+    "sit": "Sit",
+    "sleep": "Sleep",
+    "greet": "Wave",
+    "reply": "Nod",
+    "cheer": "Cheer"
+  }
+}

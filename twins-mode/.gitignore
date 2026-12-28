@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+/dist/
+*.zip
+/mod/fun.twins/resources/pair/
+local-pair.json
+twins-local.json
+.trusted
+Thumbs.db
+.DS_Store
